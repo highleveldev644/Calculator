@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>calculator</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="Calculator">
+            <input id ="screen" type="text" placeholder="" readonly>
+            <div class="Buttons">
+                <button onclick="AddToScreen('+')" id="Oparator">+</button>
+                <button onclick="AddToScreen(2)">2</button>
+                <button onclick="AddToScreen(3)">3</button>
+                <button onclick="AddToScreen(1)">1</button>
+                <button onclick="AddToScreen('*')" id="Oparator">*</button>
+                <button onclick="AddToScreen(5)">5</button>
+                <button onclick="AddToScreen(6)">6</button>
+                <button onclick="AddToScreen(4)">4</button>
+                <button onclick="AddToScreen('/')" id="Oparator">/</button>
+                <button onclick="AddToScreen(8)">8</button>
+                <button onclick="AddToScreen(9)">9</button>
+                <button onclick="AddToScreen(7)">7</button>
+                <button onclick="AddToScreen('-')" id="Oparator">-</button>
+                <button onclick="calculate()">=</button>
+                <button onclick="AddToScreen(0)">0</button>
+                <button onclick="Clear()">AC</button>
+            </div>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
